@@ -1,8 +1,8 @@
 {
   "counts": {
-    "candidate_ipv4_networks": 16510,
+    "candidate_ipv4_networks": 16552,
     "candidate_ipv6_networks": 1550,
-    "candidate_raw_networks": 18067,
+    "candidate_raw_networks": 18109,
     "google_protected_networks": 185,
     "iran_ipv4_networks": 1750,
     "iran_ipv6_networks": 577,
@@ -19,17 +19,17 @@
     "tor_ipv6_networks": 0,
     "tor_networks_raw": 699,
     "total_protected_networks": 196,
-    "x4bnet_networks": 11194
+    "x4bnet_networks": 11236
   },
-  "generated_at": "2026-11-28T13:23:24.026370Z",
+  "generated_at": "2026-11-28T21:08:49.463206Z",
   "google_relay_generated_at": "2026-11-27T21:17:15Z",
   "optional_source_failures": [],
   "output_sha256": {
     "iran-v4.txt": "be22f418c03816d40419867ebad0423718ce00c45b2d05ca261d2495db51f1a0",
     "iran-v6.txt": "6aab409771796692338c104e0700cdd25232fde15e9688a8c02df33e71f48598",
-    "tor-v4.txt": "69c6fbf2bb486de931f9a6e8a8a2c46b851d6d648c4792f66c3c3a1ada813bba",
+    "tor-v4.txt": "9d8c1880808b1f5c708b26d5c1c4ba19a1c6345f23b467dedf139fe941f2a542",
     "tor-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "vpn-proxy-v4.txt": "87fec13f4a02faa599e6be62f8342021dca9fda9f5c485568560db48f8df1798",
+    "vpn-proxy-v4.txt": "d26f9f2bff30bed2d5cefa7306aadff54bf93b97eac37c6c10641e923a260b96",
     "vpn-proxy-v6.txt": "db491f0ddb3bb7b8023d8ad7713cd03ea950a5913a8f10c1f6b287f5c5ae6b0a"
   },
   "policy": {
@@ -133,13 +133,13 @@
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
-      "bytes": 17911,
-      "sha256": "e9e0ab375e56aa73944bfe6aa30d9f8d1ad9ea1e0118931b105af2f16470ad7b",
+      "bytes": 17907,
+      "sha256": "4f5f6d150a1df7ec069f422678fa2a35b6bedef10303932a7b1f24ff3c1683d9",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
-      "bytes": 183681,
-      "sha256": "755bd63075fa56933343823993cca0a2f945e24bd203b8079c2b08222f81fbdd",
+      "bytes": 184408,
+      "sha256": "07634d81f54cba4d653cf21068ef313dd328389f32287ffe8cd1d891dc6ddc10",
       "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt"
     }
   }
