@@ -1,8 +1,8 @@
 {
   "counts": {
-    "candidate_ipv4_networks": 16802,
+    "candidate_ipv4_networks": 16800,
     "candidate_ipv6_networks": 1562,
-    "candidate_raw_networks": 18370,
+    "candidate_raw_networks": 18368,
     "google_protected_networks": 185,
     "iran_ipv4_networks": 1751,
     "iran_ipv6_networks": 578,
@@ -15,21 +15,21 @@
     "public_proxy_networks_observed": 10157,
     "ripe_ir_resource_records": 2553,
     "static_protected_networks": 11,
-    "tor_ipv4_networks": 760,
+    "tor_ipv4_networks": 764,
     "tor_ipv6_networks": 0,
-    "tor_networks_raw": 760,
+    "tor_networks_raw": 764,
     "total_protected_networks": 196,
     "x4bnet_networks": 11372
   },
-  "generated_at": "2026-12-16T12:41:47.359737Z",
-  "google_relay_generated_at": "2026-12-16T08:33:49Z",
+  "generated_at": "2026-12-16T21:52:56.622585Z",
+  "google_relay_generated_at": "2026-12-16T21:03:56Z",
   "optional_source_failures": [],
   "output_sha256": {
     "iran-v4.txt": "871c11b90b2a43c142c51f25eeceaed0a27b11c42346f4ed4bf550f474b4f4db",
     "iran-v6.txt": "51e2493b0331ae3ae7982d2d236b255bad1338439fef8724490328e9f85907ec",
-    "tor-v4.txt": "fdebd61ef1432968f8437e43ce32491cfa8a29c3556488a73677891abbf46873",
+    "tor-v4.txt": "1c3e8bf7ab6fc97d3d5ba6bc0a4a8980e260916df51c5617bfa38d6597e8b0b1",
     "tor-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "vpn-proxy-v4.txt": "5b1c4e550c4b5e34a9706bd9d85269f3b92cdd4b3202d953e17ccc61f3394bc3",
+    "vpn-proxy-v4.txt": "3089a471a50f15ec060676ca22fe0e0f531d16dd2b6ca779dce35c3a247bcb20",
     "vpn-proxy-v6.txt": "8e4dabaeec072cb2a40d3e35f87463c2423535d8c30aa5d0ebbee55dd28da203"
   },
   "policy": {
@@ -57,7 +57,7 @@
   "sources": {
     "google_protection": {
       "bytes": 139106,
-      "sha256": "a7ef84f16b612e06e033c53ffd8602d218ab366f5e59b5671f07a0fc431c062a",
+      "sha256": "c860acf0d7b4f8a30f2be0fd06521ac048494e7e4ce7a9abbabd682d928f2af1",
       "url": "https://raw.githubusercontent.com/digicompkala/dck-google-ipranges-relay/main/dist/google-ipranges.json"
     },
     "provider_airvpn": {
@@ -133,13 +133,13 @@
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
-      "bytes": 19503,
-      "sha256": "468b760ba9e539c89264acdaf5d3d5756903d9f1a1deedc93c7f0524dced58bd",
+      "bytes": 19574,
+      "sha256": "5f0c1568ed3c73d9d144ea9574817ae28f1fcdd58aec1b3a7cfb2b39268d9a4a",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
-      "bytes": 186618,
-      "sha256": "97252288424fb0c59f6f0edbf4428e6920a10c8a9aff59c293923eda9c1cec0c",
+      "bytes": 186615,
+      "sha256": "1b4db13ced15bc9848dbe6da00b9542d7069d10c8cd5a7f62ff7e4ca64d3cba7",
       "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt"
     }
   }
