@@ -21,7 +21,7 @@
     "total_protected_networks": 196,
     "x4bnet_networks": 11423
   },
-  "generated_at": "2026-12-18T22:57:37.417806Z",
+  "generated_at": "2026-12-19T02:25:23.409533Z",
   "google_relay_generated_at": "2026-12-18T21:58:53Z",
   "optional_source_failures": [],
   "output_sha256": {
@@ -128,13 +128,13 @@
       "warning_signal": false
     },
     "ripe": {
-      "bytes": 8339486,
-      "sha256": "5df9d42cad6d8d6a0a427e096fa20e934dcde6d1b7cb29e78f149fb2a3f3aacf",
+      "bytes": 8339801,
+      "sha256": "f2552c495bf138ce8e862bab449cfd38ec921e765281b1f88fc8565603756c58",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
       "bytes": 19191,
-      "sha256": "576330627c978d09872c4cc8e03f6485befeef395ef0b14b9e7b0073354fba5a",
+      "sha256": "219ae94475465471b816cbc6f364cb48ed9452d495735e2a3670588e70c04749",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
