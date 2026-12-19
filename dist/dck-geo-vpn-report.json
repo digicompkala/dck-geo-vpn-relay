@@ -1,8 +1,8 @@
 {
   "counts": {
-    "candidate_ipv4_networks": 16697,
+    "candidate_ipv4_networks": 16700,
     "candidate_ipv6_networks": 1562,
-    "candidate_raw_networks": 18265,
+    "candidate_raw_networks": 18268,
     "google_protected_networks": 185,
     "iran_ipv4_networks": 1752,
     "iran_ipv6_networks": 578,
@@ -15,21 +15,21 @@
     "public_proxy_networks_observed": 10157,
     "ripe_ir_resource_records": 2554,
     "static_protected_networks": 11,
-    "tor_ipv4_networks": 740,
+    "tor_ipv4_networks": 743,
     "tor_ipv6_networks": 0,
-    "tor_networks_raw": 740,
+    "tor_networks_raw": 743,
     "total_protected_networks": 196,
     "x4bnet_networks": 11423
   },
-  "generated_at": "2026-12-19T18:40:12.597808Z",
+  "generated_at": "2026-12-19T22:25:59.952605Z",
   "google_relay_generated_at": "2026-12-18T21:58:53Z",
   "optional_source_failures": [],
   "output_sha256": {
     "iran-v4.txt": "82cf45619e3a36371f2eda3e078e6f4d8a2dce99b5f76edc06b80213ffd306d9",
     "iran-v6.txt": "51e2493b0331ae3ae7982d2d236b255bad1338439fef8724490328e9f85907ec",
-    "tor-v4.txt": "c6df5bc8243c72f9878e23174e7d460e634f53b5431d17b9e587bd1556efdc50",
+    "tor-v4.txt": "e92435bb9a34dbb18bb1ce2eb3902259c13b6e9926e4a527b8f906ebc8d4bf73",
     "tor-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "vpn-proxy-v4.txt": "068183fea58b57e95d1a42b6adb93481cdebda3f73e76a53163a028a98ba5707",
+    "vpn-proxy-v4.txt": "488f8ee227b32e9e3d506260cfe3b0301ce801349ac8369d2f867ec3ae264958",
     "vpn-proxy-v6.txt": "8e4dabaeec072cb2a40d3e35f87463c2423535d8c30aa5d0ebbee55dd28da203"
   },
   "policy": {
@@ -133,8 +133,8 @@
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
-      "bytes": 19161,
-      "sha256": "ff4b78ccc4131cf403bed41a0567739d6b36242c2d8849c7141dc606eb91eacb",
+      "bytes": 19206,
+      "sha256": "286827dabcb8aa6241405251c22b1b1fd01c5620f95cc06633c917cac23f6d0c",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
