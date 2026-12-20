@@ -21,7 +21,7 @@
     "total_protected_networks": 196,
     "x4bnet_networks": 11423
   },
-  "generated_at": "2026-12-19T22:25:59.952605Z",
+  "generated_at": "2026-12-20T01:15:42.755538Z",
   "google_relay_generated_at": "2026-12-18T21:58:53Z",
   "optional_source_failures": [],
   "output_sha256": {
@@ -129,7 +129,7 @@
     },
     "ripe": {
       "bytes": 8339801,
-      "sha256": "f2552c495bf138ce8e862bab449cfd38ec921e765281b1f88fc8565603756c58",
+      "sha256": "d58c2283246a2430ace40f4e2a72688a16af54e6a030d6b6f8de645b1173db8c",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
