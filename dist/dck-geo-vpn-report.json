@@ -1,8 +1,8 @@
 {
   "counts": {
-    "candidate_ipv4_networks": 16683,
+    "candidate_ipv4_networks": 16682,
     "candidate_ipv6_networks": 1562,
-    "candidate_raw_networks": 18252,
+    "candidate_raw_networks": 18251,
     "google_protected_networks": 185,
     "iran_ipv4_networks": 1752,
     "iran_ipv6_networks": 578,
@@ -21,15 +21,15 @@
     "total_protected_networks": 196,
     "x4bnet_networks": 11417
   },
-  "generated_at": "2026-12-21T02:25:33.827991Z",
+  "generated_at": "2026-12-21T09:19:55.900643Z",
   "google_relay_generated_at": "2026-12-18T21:58:53Z",
   "optional_source_failures": [],
   "output_sha256": {
     "iran-v4.txt": "82cf45619e3a36371f2eda3e078e6f4d8a2dce99b5f76edc06b80213ffd306d9",
     "iran-v6.txt": "51e2493b0331ae3ae7982d2d236b255bad1338439fef8724490328e9f85907ec",
-    "tor-v4.txt": "b30b465d877566a32d8d59c8ed9f4874193e4761e4ad02d8bd6be6dec5f782b4",
+    "tor-v4.txt": "566d6792362f312868ef5cb60a970f6277dead742a6a3b6204ba2171d01b5720",
     "tor-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "vpn-proxy-v4.txt": "25fd0900cb5d3562e67510a24659f0ab1f2d7c59c943b7962e847eb0bff9622f",
+    "vpn-proxy-v4.txt": "8b195735e3374c1843420e159bfa3a2b3cbdd17a8d61e9b7fe8ff27c4c73425c",
     "vpn-proxy-v6.txt": "8e4dabaeec072cb2a40d3e35f87463c2423535d8c30aa5d0ebbee55dd28da203"
   },
   "policy": {
@@ -133,8 +133,8 @@
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
-      "bytes": 19148,
-      "sha256": "f4ddb829197d02fa15ac5d919789880637f7d406c80a53eb9bc77a8cc6805d25",
+      "bytes": 19149,
+      "sha256": "13cf1867e25191d40379a0b757c1e92834a07bf7b25c6851579ec4ffacf5cd09",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
