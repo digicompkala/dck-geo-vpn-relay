@@ -1,8 +1,8 @@
 {
   "counts": {
-    "candidate_ipv4_networks": 16738,
+    "candidate_ipv4_networks": 16725,
     "candidate_ipv6_networks": 1566,
-    "candidate_raw_networks": 18311,
+    "candidate_raw_networks": 18298,
     "google_protected_networks": 185,
     "iran_ipv4_networks": 1751,
     "iran_ipv6_networks": 578,
@@ -15,21 +15,21 @@
     "public_proxy_networks_observed": 10157,
     "ripe_ir_resource_records": 2553,
     "static_protected_networks": 11,
-    "tor_ipv4_networks": 734,
+    "tor_ipv4_networks": 735,
     "tor_ipv6_networks": 0,
-    "tor_networks_raw": 734,
+    "tor_networks_raw": 735,
     "total_protected_networks": 196,
-    "x4bnet_networks": 11456
+    "x4bnet_networks": 11442
   },
-  "generated_at": "2026-12-27T13:46:33.444957Z",
+  "generated_at": "2026-12-27T19:00:00.792844Z",
   "google_relay_generated_at": "2026-12-25T22:54:58Z",
   "optional_source_failures": [],
   "output_sha256": {
     "iran-v4.txt": "bf347fa297d92f3fe2e349123727c1cae5dfaf78a3a9c9e24367b648fdcfecd5",
     "iran-v6.txt": "51e2493b0331ae3ae7982d2d236b255bad1338439fef8724490328e9f85907ec",
-    "tor-v4.txt": "a5f90e9c749d870769170c54aed27db818eafbb8dea9a72c7cba83a1106182d7",
+    "tor-v4.txt": "7593ef676f688a0572a66ffe4d2ed5ecc33693a9f6306f7345c140067ea4784c",
     "tor-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "vpn-proxy-v4.txt": "e229ccaa58a149dcaff337ef4bddbce547ea2c3fe8ae5971df32d809ed13b564",
+    "vpn-proxy-v4.txt": "ada1e298a9681d64d3d8cb2bb6e1cff478e25b98bd0a99de3b558c3acd3ebbd8",
     "vpn-proxy-v6.txt": "da5f06cf760ff4eb65f5e488f028a4b93448be656e5f6face466dbcaffc5f365"
   },
   "policy": {
@@ -133,13 +133,13 @@
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
-      "bytes": 19097,
-      "sha256": "aaffeffcfd6c771e547b5b4c69801451902f933846429ccaab88cddbf19b5caf",
+      "bytes": 19098,
+      "sha256": "da5bd9a8899fad5fcaf6578f1e0b2a118d2ac3e76f77ac38f240c41045a09f46",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
-      "bytes": 187836,
-      "sha256": "b5d5ebdfd00bcc9d052400b08f5c92290fff5bf965091de39d9bb1c4b3603c15",
+      "bytes": 187615,
+      "sha256": "f59489d94c5606e8a0b562705f5ebb71923e7fb5cc0f074bf48fce12aa9184d0",
       "url": "https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt"
     }
   }
