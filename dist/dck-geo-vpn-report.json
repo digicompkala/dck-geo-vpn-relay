@@ -1,8 +1,8 @@
 {
   "counts": {
-    "candidate_ipv4_networks": 16680,
+    "candidate_ipv4_networks": 16682,
     "candidate_ipv6_networks": 1566,
-    "candidate_raw_networks": 18253,
+    "candidate_raw_networks": 18255,
     "google_protected_networks": 185,
     "iran_ipv4_networks": 1751,
     "iran_ipv6_networks": 578,
@@ -15,21 +15,21 @@
     "public_proxy_networks_observed": 10157,
     "ripe_ir_resource_records": 2553,
     "static_protected_networks": 11,
-    "tor_ipv4_networks": 737,
+    "tor_ipv4_networks": 739,
     "tor_ipv6_networks": 0,
-    "tor_networks_raw": 737,
+    "tor_networks_raw": 739,
     "total_protected_networks": 196,
     "x4bnet_networks": 11457
   },
-  "generated_at": "2026-12-28T22:50:17.983507Z",
+  "generated_at": "2026-12-29T04:47:45.116788Z",
   "google_relay_generated_at": "2026-12-28T22:28:25Z",
   "optional_source_failures": [],
   "output_sha256": {
     "iran-v4.txt": "bf347fa297d92f3fe2e349123727c1cae5dfaf78a3a9c9e24367b648fdcfecd5",
     "iran-v6.txt": "51e2493b0331ae3ae7982d2d236b255bad1338439fef8724490328e9f85907ec",
-    "tor-v4.txt": "3035199609cf900f1eb95da949fbb7434fada4e76ed1702110acf59a46b86d51",
+    "tor-v4.txt": "97b3ed5ab94ff239d16dceecc9ff937e58427725e648467f6a42805b59f2d1fc",
     "tor-v6.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "vpn-proxy-v4.txt": "eae796f6bbc42bd4a25f122840c9e49682755112da6e208410c6fceb23668c59",
+    "vpn-proxy-v4.txt": "c140e350972cd363f6bc280da0b4ace1e4276686b69b331016e6793723131bc6",
     "vpn-proxy-v6.txt": "da5f06cf760ff4eb65f5e488f028a4b93448be656e5f6face466dbcaffc5f365"
   },
   "policy": {
@@ -128,13 +128,13 @@
       "warning_signal": false
     },
     "ripe": {
-      "bytes": 8344129,
-      "sha256": "63891b2174e39366fce668c331d6cbdaab7cf2ebf815e2c3aa2427fb1edf79d4",
+      "bytes": 8345043,
+      "sha256": "80b4e4325b28650342ae44ffbebf5c71aae81679df6eba8a170f165650bcf57e",
       "url": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-latest"
     },
     "tor": {
-      "bytes": 19130,
-      "sha256": "0f415d9e4f99768e2156f800eb2bc68ee5be3c49471af5ca7cbbb675b5ed19c9",
+      "bytes": 19159,
+      "sha256": "10d31f39e130fe1c822acb055457c3570bcc95146132448c7183e6c71d575b32",
       "url": "https://check.torproject.org/torbulkexitlist"
     },
     "x4bnet": {
